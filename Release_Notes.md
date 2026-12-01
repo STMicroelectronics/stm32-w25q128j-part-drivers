@@ -9,6 +9,42 @@ More detailed documentation is available at [W25Q128J Part Drivers online docume
 
 # Update history
 
+<label for="collapse-v-2-1-2" aria-hidden="true">**2.1.2 / 27-Novembre-2026**</label>
+<div>
+
+
+## Main changes
+
+Fourth official release of W25Q128J Part Drivers.
+
+## Contents
+
+Miscellaneous update of .config files.
+
+## Known limitations
+
+None.
+
+## Development toolchains and compilers
+
+- IAR Embedded Workbench for ARM (EWARM) toolchain V9.60.3 + ST-LINK.
+- MDK-ARM Keil uVision V5.42.
+- STM32CubeIDE for Visual Studio Code (GCC13 compiler).
+
+## Supported devices and boards
+
+All boards with native part support or integration through compatible expansion shields.
+
+## Backward compatibility
+
+None.
+
+## Dependencies
+
+STM32 HAL Drivers V2.y.z
+
+</div>
+
 <label for="collapse-v-2.1.1" aria-hidden="true">**2.1.1 / 25-September-2026**</label>
 <div>
 
